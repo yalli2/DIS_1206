@@ -143,7 +143,7 @@
     const best = S.exams.length ? Math.max(...S.exams.map(e => e.pct)) : null;
     const lp = lec => { const qs = Q.filter(q => lecOf(q) === lec); return Math.round(qs.filter(q => S.res[q.n] === 1).length / qs.length * 100); };
     app.innerHTML = `
-      <section class="card hero"><span class="big">🇪🇸</span>
+      <section class="card hero"><span class="big flagbig"></span>
         <h1>${S.name ? S.name + ', ' : ''}¡Ánimo! 💪</h1>
         <p>스페인어 회화 I · 9과 「Me gusta mucho viajar」 · 10과 「¿Qué te pasa?」 — 문법 · 동사변형 · 교재 회화로 만든 기말고사 예상문제 200</p>
         <div class="stats">

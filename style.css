@@ -129,3 +129,4 @@ h3{font-size:16px;margin:20px 0 8px}
 .kbd[hidden]{display:none}
 .hero p,.hero h1{padding-right:90px}
 @media (max-width:640px){.hero p,.hero h1{padding-right:0}}
+.flagbig{width:84px;height:56px;border-radius:8px;top:18px!important;right:20px!important;background:linear-gradient(var(--red) 0 25%,var(--yel) 25% 75%,var(--red) 75%);box-shadow:0 2px 8px rgba(0,0,0,.18)}
